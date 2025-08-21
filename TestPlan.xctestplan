@@ -1,0 +1,24 @@
+{
+  "configurations" : [
+    {
+      "id" : "77001BA0-A3CB-404A-95D7-B342CFA304D4",
+      "name" : "Configuration 1",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "testTimeoutsEnabled" : true
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:",
+        "identifier" : "FeaturePackageTests",
+        "name" : "FeaturePackageTests"
+      }
+    }
+  ],
+  "version" : 1
+}
